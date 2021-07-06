@@ -43,5 +43,4 @@ sipが立たないと全く動かないSIPクライアントがあったため�
 [https://www.asterisk.org/](https://www.asterisk.org/)  
 [https://www.voip-info.jp/index.php/Asterisk_18](https://www.voip-info.jp/index.php/Asterisk_18)  
 Docker（on Windows WSL2） Ubuntu イメージ利用。マニュアル通り、展開・コンパイル・インストール。  
-SIPレジストだけ可能にしてテスト。
 
