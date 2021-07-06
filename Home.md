@@ -39,9 +39,9 @@ iOS標準電話帳は、同期はしないもの設定済みならLDAP問い合�
 ![画面3](https://github.com/techosaki/dockeropenldap/blob/main/slide_3.JPG)
 
 ## Asterisk でSIPレジスト
-sipが立たないと全く動かないSIPクライアントがあったため。
-[https://www.asterisk.org/](https://www.asterisk.org/)
-[https://www.voip-info.jp/index.php/Asterisk_18](https://www.voip-info.jp/index.php/Asterisk_18)
-Docker（on Windows WSL2） Ubuntu イメージ利用。マニュアル通り、展開・コンパイル・インストール。
+sipが立たないと全く動かないSIPクライアントがあったため。  
+[https://www.asterisk.org/](https://www.asterisk.org/)  
+[https://www.voip-info.jp/index.php/Asterisk_18](https://www.voip-info.jp/index.php/Asterisk_18)  
+Docker（on Windows WSL2） Ubuntu イメージ利用。マニュアル通り、展開・コンパイル・インストール。  
 SIPレジストだけ可能にしてテスト。
 
