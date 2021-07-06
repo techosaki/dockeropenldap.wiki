@@ -29,5 +29,7 @@ iOS標準電話帳は、同期はしないもの設定済みならLDAP問い合�
 デメリット：都度問い合わせになる。よく使う番号は、ローカルの電話帳にユーザーが自分で登録してもらえればよいかもしれない。
 
 ## 動き
-![画面1](https://github.com/techosaki/dockeropenldap/blob/main/slide_3.JPG)
+![画面1](https://github.com/techosaki/dockeropenldap/blob/main/slide_1.JPG)
+![画面2](https://github.com/techosaki/dockeropenldap/blob/main/slide_2.JPG)
+![画面3](https://github.com/techosaki/dockeropenldap/blob/main/slide_3.JPG)
 
